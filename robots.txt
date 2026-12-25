@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://darkblade268.github.io/MirkoKesicIT2026/sitemap.xml
