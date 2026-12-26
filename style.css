@@ -1,6 +1,4 @@
 
-/* OSNOVNA PODESAVANJA */
-
 * {
     margin: 0;
     padding: 0;
@@ -24,8 +22,6 @@ a {
     color: inherit;
 }
 
-
-/* NAVIGACIJA */
 
 header {
     background-color: #191c22;
@@ -70,8 +66,6 @@ header {
     color: #e63946;
 }
 
-
-/* POCETNA SEKCIJA */
 
 .hero {
     min-height: 600px;
@@ -124,8 +118,6 @@ header {
 }
 
 
-/* ZAJEDNICKE SEKCIJE */
-
 .section {
     padding: 90px 10%;
 }
@@ -145,7 +137,6 @@ header {
 }
 
 
-/* O NAMA */
 
 .about {
     background-color: #191c22;
@@ -174,8 +165,6 @@ header {
     display: block;
 }
 
-
-/* USLUGE */
 
 .services {
     background-color: #111318;
@@ -217,8 +206,6 @@ header {
 }
 
 
-/* KONTAKT */
-
 .contact {
     background-color: #191c22;
 }
@@ -246,8 +233,6 @@ header {
 }
 
 
-/* FOOTER */
-
 footer {
     background-color: #0b0d11;
     text-align: center;
@@ -256,8 +241,6 @@ footer {
     font-size: 14px;
 }
 
-
-/* RESPONSIVE DIZAJN */
 
 @media (max-width: 768px) {
 
@@ -302,7 +285,6 @@ footer {
     }
 }
 
-/* SHARE DUGME */
 
 .share-section {
     text-align: center;
@@ -327,8 +309,6 @@ footer {
     background-color: #bd2633;
 }
 
-
-/* FAQ SEKCIJA */
 
 .faq {
     background-color: #111318;
@@ -357,8 +337,6 @@ footer {
     color: #c3c5ca;
 }
 
-
-/* DODATNA MOBILNA OPTIMIZACIJA */
 
 @media (max-width: 480px) {
 
